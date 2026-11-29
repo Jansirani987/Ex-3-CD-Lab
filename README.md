@@ -19,7 +19,7 @@ To write a yacc program to recognize a valid arithmetic expression that uses ope
 %}
 
 %%
-
+ 
 [0-9]+                  { return NUMBER; }
 [a-zA-Z][a-zA-Z0-9]*    { return ID; }
 
